@@ -1,0 +1,32 @@
+# Flutter
+build/
+.dart_tool/
+.pub-cache/
+.pub/
+*.lock
+*.iml
+
+# Android
+android/.gradle/
+android/local.properties
+
+# iOS
+ios/.symlinks/
+ios/Pods/
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+
+# macOS
+macos/Flutter/Flutter.framework
+macos/Flutter/FlutterMacOS.framework
+
+# Web
+web/
+
+# IDE
+.idea/
+.vscode/
+
+# Temporary files
+*.tmp
+*.log
